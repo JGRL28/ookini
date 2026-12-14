@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", function () {
         observer.observe(el);
     });
 });
-
+/*
 (function(){
 	var due_date = new Date('2026-12-13');
 	var days_deadline = 1;
@@ -58,5 +58,7 @@ document.addEventListener("DOMContentLoaded", function () {
 	}
 	
 })()
+
+*/
 
 
